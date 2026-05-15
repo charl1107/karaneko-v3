@@ -1,0 +1,18 @@
+{
+  "runtime": "edge",
+  "name": "api/auth/verify",
+  "deploymentTarget": "v8-worker",
+  "entrypoint": "index.js",
+  "assets": [],
+  "framework": {
+    "slug": "nextjs",
+    "version": "15.5.2"
+  },
+  "environment": {
+    "__NEXT_BUILD_ID": "2WNgdsWsKc2yiEWbVdPby",
+    "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "ykd5CEY0FUd8If6QFjjXojZ9jwR+hUBxEQilJ6YA/Ls=",
+    "__NEXT_PREVIEW_MODE_ID": "ea57d7cd39c5fd7078e69aa7aec3394b",
+    "__NEXT_PREVIEW_MODE_SIGNING_KEY": "d12154b09610c21f472d3ac7eda2e33cf5ebbf8063185bab9ff9f0bb7eb34b72",
+    "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "332bfbb5429d1598c2f79e3c117c532386f276f1b99aed5cd3928b43d0f5c9d7"
+  }
+}
